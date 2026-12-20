@@ -29,6 +29,9 @@
 - [Questions to ask about affordable luxury rehab](https://local-business-guides.github.io/haven-rehab-los-angeles/affordable-luxury-rehab/): Looking for an affordable luxury rehab? Learn about personalized treatment options in Encino, Los Angeles, and call Haven Rehab to discuss your needs.
 - [Affordable luxury rehab los angeles in Encino](https://local-business-guides.github.io/haven-rehab-los-angeles/affordable-luxury-rehab-los-angeles/): Compare affordable luxury rehab los angeles options and care levels in Los Angeles. Call Haven Rehab in Encino to discuss a treatment plan today.
 
+## Newsroom
+- [A New Haven Rehab Guide Explains Luxury Addiction Care in Los Angeles](https://local-business-guides.github.io/haven-rehab-los-angeles/news/2026-12-20-a-new-haven-rehab-guide-explains-luxury-addiction/): Haven Rehab has released a guide on luxury addiction treatment in Los Angeles, with a podcast episode and audio version on SoundCloud. (2026-12-20)
+
 ## Pages
 - [Luxury Rehab in Los Angeles, California](https://local-business-guides.github.io/haven-rehab-los-angeles/): Find personalized addiction treatment in Los Angeles, with detox, residential, outpatient, and continuing care options in Encino. Call +1818-456-1927.
 - [About and Contact Haven Rehab](https://local-business-guides.github.io/haven-rehab-los-angeles/about/): About Haven Rehab, Los Angeles.
@@ -36,3 +39,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/haven-rehab-los-angeles/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/haven-rehab-los-angeles/news/rss.xml)
